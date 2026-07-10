@@ -125,3 +125,91 @@ ul li{
     color: #000000;
     margin-top: 10px;
 }
+/* secure spot section */
+.secure-spot{
+    padding: 50px 0;
+}
+.secure-spot h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.secure-spot p{
+    text-align: center;
+    font-size: 11px;
+    color: #585757;
+    margin-bottom: 30px;
+}
+
+/* pricing card */
+.pricing-card-area{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 20px;
+    gap: 20px;
+}
+.pricing-card-area .princing-card{
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding: 20px;
+}
+.pricing-card-area .princing-card h3{
+    font-size: 11px;
+    margin-bottom: 10px;
+    color: #42444a;
+    font-weight:600;
+    text-transform: uppercase;
+}
+.pricing-card-area .princing-card .price{
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 10px;
+    text-align: left;
+}
+.pricing-card-area .princing-card .price-description{
+    font-size: 12px;
+    color: #585757;
+    margin-bottom: 20px;
+    text-align: left;
+}
+.border-line{
+    border-bottom: 1px solid #b1b1b1;
+    margin-bottom: 20px;
+}
+.pricing-card-area .princing-card .pricing-card-list{
+    margin-bottom: 20px;
+}
+.pricing-card-area .princing-card .pricing-card-list li{
+    font-size: 11px;
+    color: #000000;
+    margin-bottom: 10px;
+    list-style: disc;
+    margin-left: 20px;
+}
+.btn-area-without-bg{
+    text-align: center;
+    padding: 10px 50px;
+    border-radius: 5px;
+    border: 1px solid #1D4ED8;    
+}
+.btn-area-without-bg a{ 
+    font-size: 12px;
+    font-weight: bold;
+    color: #1D4ED8;
+}
+
+.btn-area-with-bg{
+    text-align: center;
+    padding: 10px 50px;
+    border-radius: 5px;
+    background-color: #1D4ED8;
+    
+}
+.btn-area-with-bg a{ 
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+}
