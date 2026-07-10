@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    font-family: 'Inter', sans-serif;
 }
 a{
     text-decoration: none;
@@ -11,6 +12,7 @@ ul li{
 .container{
     width: 80%;
     margin: auto;
+    padding: 10px 0;
 }
 #header-area{
     background-color: #ffffff;
@@ -20,6 +22,65 @@ ul li{
     justify-content: space-between;
     align-items: center;
 }
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul li{
+    margin-left: 20px;
+}
+.navbar ul li a{
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+}
+.btn-area-design{
+    background-color: #1D4ED8;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+.btn-area-design a{
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 13px;
+    font-weight: bold;
+}
+.btn-area-design:hover{
+    background-color: #2c39c7;
+}
 body{
     background-color: antiquewhite;
+}
+.hero-section{
+    background-image: url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.hero-content{
+    text-align: center;
+    padding-top: 120px;
+}
+.hero-content h2{
+    font-size: 50px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.hero-content p{
+    font-size: 16px;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.hero-content .btn-area{
+    margin-top: 200px;
+}
+.hero-content .btn-area a{
+    background-color: #1D4ED8;
+    padding: 16px 40px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;    
 }
